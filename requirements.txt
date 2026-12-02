@@ -1,0 +1,5 @@
+numpy==2.4.6
+scipy==1.17.1
+# mediapipe 1.2.3 depends on opencv-contrib-python; do not also install opencv-python
+opencv-contrib-python==5.1.0.95
+mediapipe==1.2.3
